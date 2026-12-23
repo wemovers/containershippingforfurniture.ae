@@ -2,6 +2,7 @@ import { Helmet } from 'react-helmet';
 import '../assets/css/BlogPage.css'
 import img from '../assets/img/container1.jpg';
 import img2 from '../assets/img/c1.jpg';
+import img3 from '../assets/img/blog3-1.png';
 import { Link } from 'react-router-dom';
 
 const BlogPage = () => {
@@ -26,6 +27,16 @@ const BlogPage = () => {
       thumbnail: img2,
       date: 'December 4, 2025',
       url: '/blog/how-to-choose-right-container'
+    },
+    {
+      id: 3,
+      title: 'Air Freight Services Abu Dhabi in 2027: A Complete Guide to Faster Global Shipping',
+      description: 'Plan your overseas relocation in 2027 with international moving experts in Abu Dhabi. Discover 6 essential steps for a smooth and stress-free move.',
+      metaTitle:'Air Freight Services Abu Dhabi in 2027 | WeMovers',
+      metaDescription:'Explore air freight services in Abu Dhabi for 2027. Discover cargo options, shipping procedures, documentation and international freight support with WeMovers.',
+      thumbnail: img3,
+      date: 'December 22, 2026',
+      url: '/blog/air-freight-forwarders'
     },
   ];
   const titles = blogPosts.map(post => post.metaTitle).join(' | ');
