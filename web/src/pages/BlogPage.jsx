@@ -3,6 +3,7 @@ import '../assets/css/BlogPage.css'
 import img from '../assets/img/container1.jpg';
 import img2 from '../assets/img/c1.jpg';
 import img3 from '../assets/img/blog3-1.png';
+import img4 from '../assets/img/blog4-1.png';
 import { Link } from 'react-router-dom';
 
 const BlogPage = () => {
@@ -37,6 +38,16 @@ const BlogPage = () => {
       thumbnail: img3,
       date: 'December 22, 2026',
       url: '/blog/air-freight-forwarders'
+    },
+    {
+      id: 4,
+      title: '7 Benefits of Choosing Professional Road Freight Forwarding Services',
+      description: 'Discover 7 benefits of professional road freight forwarding services in the UAE, from cost savings and faster deliveries to cargo safety and logistics efficiency.',
+      metaTitle:'7 Benefits of Professional Road Freight Forwarding Services',
+      metaDescription:'Discover 7 benefits of professional road freight forwarding services in the UAE, from cost savings and faster deliveries to cargo safety and logistics efficiency.',
+      thumbnail: img4,
+      date: 'December 23, 2026',
+      url: '/blog/7-benefits-professional-road-freight-forwarding-services'
     },
   ];
   const titles = blogPosts.map(post => post.metaTitle).join(' | ');
